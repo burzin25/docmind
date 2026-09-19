@@ -1,0 +1,12 @@
+[
+  {
+    "question": "How does retrieval-augmented generation combine a retriever and generator?",
+    "expected_source_contains": "2005.11401",
+    "notes": "Should hit the original RAG paper (Lewis et al.) once ingested via scripts/download_sample_papers.py"
+  },
+  {
+    "question": "What is the BM25 ranking function used for?",
+    "expected_source_contains": "",
+    "notes": "Fill in expected_source_contains after ingesting your own corpus; leave '' to skip the hit-rate check for this row."
+  }
+]
