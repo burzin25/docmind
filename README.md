@@ -119,6 +119,16 @@ python evaluate.py
 80% / 60% / 100%; it was not backed by the test set in the repository (one scorable question at the time),
 so it was removed. Run `python evaluate.py` to produce real numbers (saved to `eval/results.json`).
 
+### Export data for the interactive demo
+
+```bash
+python scripts/export_demo.py --answers   # --answers needs GROQ_API_KEY; omit it to skip LLM answers
+```
+
+This replays all 30 questions through the real pipeline and writes `demo_export/demo.json`:
+the ranks at every stage (BM25, dense, RRF, cross-encoder), the passages involved, the benchmark
+numbers, and optionally the recorded LLM answers. The portfolio demo page is driven by that file.
+
 Limits to keep in mind: 30 questions means one question is about 3 points; the questions were written
 by the author, and the corpus is five papers on related topics, so this is a small benchmark, not a
 general claim about hybrid search.

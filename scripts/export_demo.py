@@ -94,9 +94,9 @@ def main() -> None:
             "sparse": [{"id": i, "score": round(s, 3)} for i, s in tr["sparse"][:SHOW]],
             "fused": [
                 {"id": r["id"], "rrf": round(r["rrf"], 5), "dense_rank": r["dense_rank"], "sparse_rank": r["sparse_rank"]}
-                for r in tr["fused"][:SHOW]
+                for r in tr["fused"]  # all candidates, so rank changes in the reranker can be shown
             ],
-            "reranked": [{"id": i, "score": round(s, 3)} for i, s in tr["reranked"][:SHOW]],
+            "reranked": [{"id": i, "score": round(s, 3)} for i, s in tr["reranked"]],
             "final": tr["final"],
             "answer": None,
         }
