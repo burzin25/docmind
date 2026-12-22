@@ -30,10 +30,9 @@ Pinecone's hybrid mode) use, built here from first principles so every
 step is visible and swappable.
 
 > Started as a practice notebook on Pinecone's hybrid search API (3 hardcoded
-> sentences, no generation, no eval). This is the version built to actually
-> put on a resume: real PDF ingestion, a fully local retriever, reranking,
-> cited answers, and a benchmark that proves hybrid search is worth it
-> instead of just asserting it.
+> sentences, no generation, no eval). This version adds real PDF ingestion, a
+> fully local retriever, reranking, cited answers, and a benchmark that
+> measures whether each stage helps instead of just asserting it.
 
 ---
 
@@ -92,35 +91,44 @@ whole design rationale in one table.
 
 ---
 
-## Results — does hybrid actually help?
+## Results: does each stage help?
 
-This is the part most portfolio RAG projects skip: **measuring it.**
-`evaluate.py` runs the same question set through dense-only, sparse-only,
-and hybrid retrieval and reports hit-rate@k for each, so the benefit of
-fusing the two isn't just asserted — it's in a table you can regenerate
-on your own corpus.
+`evaluate.py` runs a 30-question test set (`eval/qa_pairs.json`) over the sample corpus
+(five arXiv papers, about 500 chunks) through four setups, so every added stage can be judged on its own:
+
+| Setup | What it is |
+|---|---|
+| `dense` | Embeddings only (FAISS) |
+| `sparse` | BM25 only |
+| `fusion` | Dense + BM25 merged with Reciprocal Rank Fusion, no reranker |
+| `hybrid` | Fusion + cross-encoder reranker (the full pipeline) |
+
+Each question has an `expected_phrase`, the passage that holds the answer, and a retrieved chunk
+counts as a hit only if it contains that phrase. The metrics are **hit-rate@5** and **MRR@5**,
+reported overall and by question type:
+
+- `keyword`: the question hinges on an exact term, number or name (12 questions)
+- `semantic`: the question is a paraphrase with little word overlap with the answer (10)
+- `mixed`: a bit of both (8)
 
 ```bash
 python evaluate.py
 ```
 
-```
-Mode      Hit-rate@5     Hits/Total
--------------------------------------
-dense     80%            4/5
-sparse    60%            3/5
-hybrid    100%           5/5
-```
+**Results are not recorded in this README yet.** An earlier version showed a table of
+80% / 60% / 100%; it was not backed by the test set in the repository (one scorable question at the time),
+so it was removed. Run `python evaluate.py` to produce real numbers (saved to `eval/results.json`).
 
-The exact numbers depend on the indexed corpus and the questions in
-`eval/qa_pairs.json`; run the command above to reproduce them locally.
+Limits to keep in mind: 30 questions means one question is about 3 points; the questions were written
+by the author, and the corpus is five papers on related topics, so this is a small benchmark, not a
+general claim about hybrid search.
 
 ---
 
 ## Quickstart
 
 ```bash
-git clone <your-repo-url> && cd docmind
+git clone https://github.com/burzin25/docmind.git && cd docmind
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env          # add a free Groq key: console.groq.com/keys
@@ -150,7 +158,7 @@ streamlit run app.py
 | Vector store | Pinecone (hosted, needs an account + API key) | FAISS — local, free, no signup |
 | Reranking | ✗ | ✅ Cross-encoder reranker |
 | Answer generation | ✗ (returns raw chunks) | ✅ LLM answer with forced inline citations |
-| Evaluation | ✗ | ✅ Hit-rate@k across all 3 modes + answer keyword coverage |
+| Evaluation | ✗ | ✅ Passage-level hit-rate@k and MRR for dense, sparse, fusion and full pipeline, by question type |
 | Interface | Notebook cells | CLI + Streamlit app |
 
 ---
@@ -164,15 +172,18 @@ docmind/
 │   ├── text_utils.py       # hand-rolled chunker + BM25 tokenizer (zero extra deps)
 │   ├── ingest.py            # PDF → chunks → embeddings → FAISS + BM25   [build the index]
 │   ├── retriever.py          # HybridRetriever: dense / sparse / RRF / rerank   [search the index]
+│   ├── eval_utils.py          # passage-hit logic and metrics (pure Python)
 │   ├── generate.py            # citation-forcing prompt + Groq API call
 │   └── rag.py                  # ties retriever + generator into one .ask() call
-├── evaluate.py              # hit-rate@k (dense vs sparse vs hybrid) + answer keyword coverage
+├── evaluate.py              # hit-rate@k and MRR for dense / sparse / fusion / hybrid, by question type
+├── tests/                   # unit tests for chunking, fusion and the eval helpers
 ├── app.py                    # Streamlit UI
 ├── cli.py                     # quick terminal queries
 ├── scripts/
-│   └── download_sample_papers.py   # pulls a ready-to-use arXiv corpus
+│   ├── download_sample_papers.py    # pulls a ready-to-use arXiv corpus
+│   └── export_demo.py               # records every pipeline stage for the portfolio demo
 ├── eval/
-│   └── qa_pairs.json          # your test questions + expected source
+│   └── qa_pairs.json          # 30 test questions with the answer-bearing passage
 └── data/raw/                   # your PDFs go here (gitignored)
 ```
 

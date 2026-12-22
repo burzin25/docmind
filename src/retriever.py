@@ -148,3 +148,42 @@ class HybridRetriever:
                 )
             )
         return results
+
+    def trace(self, query: str, dense_k: int = config.DENSE_TOP_K, sparse_k: int = config.SPARSE_TOP_K,
+              fused_candidates: int = config.FUSED_CANDIDATES, top_k: int = config.FINAL_TOP_K) -> dict:
+        """Run the hybrid pipeline and return every intermediate stage.
+
+        Used by scripts/export_demo.py to show how a chunk moves between stages.
+        The final list is the same one `search(..., mode="hybrid")` returns.
+        """
+        qv = np.asarray(_embed_model().encode([query], normalize_embeddings=True), dtype="float32")
+        d_scores, d_ids = self.faiss_index.search(qv, dense_k)
+        dense = [(int(i), float(s)) for i, s in zip(d_ids[0], d_scores[0]) if i != -1]
+
+        bm_scores = self.bm25.get_scores(tokenize(query))
+        s_ids = np.argsort(bm_scores)[::-1][:sparse_k]
+        sparse = [(int(i), float(bm_scores[i])) for i in s_ids]
+
+        fused = reciprocal_rank_fusion([[i for i, _ in dense], [i for i, _ in sparse]])[:fused_candidates]
+        dense_rank = {i: r + 1 for r, (i, _) in enumerate(dense)}
+        sparse_rank = {i: r + 1 for r, (i, _) in enumerate(sparse)}
+        fused_rows = [
+            {"id": i, "rrf": score, "dense_rank": dense_rank.get(i), "sparse_rank": sparse_rank.get(i)}
+            for i, score in fused
+        ]
+
+        cand = [i for i, _ in fused]
+        rerank = []
+        if len(cand) > 1:
+            scores = _cross_encoder().predict([(query, self.docstore[i]["text"]) for i in cand])
+            order = np.argsort(scores)[::-1]
+            rerank = [(cand[j], float(scores[j])) for j in order]
+        else:
+            rerank = [(i, 0.0) for i in cand]
+        return {
+            "dense": dense,
+            "sparse": sparse,
+            "fused": fused_rows,
+            "reranked": rerank,
+            "final": [i for i, _ in rerank[:top_k]],
+        }

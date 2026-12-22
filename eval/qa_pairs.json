@@ -1,12 +1,182 @@
 [
   {
-    "question": "How does retrieval-augmented generation combine a retriever and generator?",
-    "expected_source_contains": "2005.11401",
-    "notes": "Should hit the original RAG paper (Lewis et al.) once ingested via scripts/download_sample_papers.py"
+    "question": "How many trainable parameters does the full RAG model have?",
+    "type": "keyword",
+    "expected_phrase": "626m",
+    "expected_source_contains": "2005.11401"
   },
   {
-    "question": "What is the BM25 ranking function used for?",
-    "expected_source_contains": "",
-    "notes": "Fill in expected_source_contains after ingesting your own corpus; leave '' to skip the hit-rate check for this row."
+    "question": "What values can the ISSUP critique token take in Self-RAG?",
+    "type": "keyword",
+    "expected_phrase": "fully supported, partially supported, no support",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "By how much does DPR beat Lucene-BM25 in top-20 passage retrieval accuracy?",
+    "type": "keyword",
+    "expected_phrase": "9%-19% absolute",
+    "expected_source_contains": "2004.04906"
+  },
+  {
+    "question": "What top-5 accuracy does DPR reach compared with BM25?",
+    "type": "keyword",
+    "expected_phrase": "65.2% vs. 42.9%",
+    "expected_source_contains": "2004.04906"
+  },
+  {
+    "question": "What pre-training objective did ORQA propose?",
+    "type": "keyword",
+    "expected_phrase": "inverse cloze task (ict) objective",
+    "expected_source_contains": "2004.04906"
+  },
+  {
+    "question": "How many parameters does BART-large have?",
+    "type": "keyword",
+    "expected_phrase": "400m parameters",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "By how many ROUGE points does BART improve over previous work on XSum?",
+    "type": "keyword",
+    "expected_phrase": "by 6 rouge over previous work",
+    "expected_source_contains": "1910.13461"
+  },
+  {
+    "question": "Which model initialises the document encoder of the RAG retriever?",
+    "type": "keyword",
+    "expected_phrase": "bertbase",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "Which algorithm finds the top-K documents for a query in RAG?",
+    "type": "keyword",
+    "expected_phrase": "maximum inner product search",
+    "expected_source_contains": ""
+  },
+  {
+    "question": "Which two negative sampling techniques does Contriever use?",
+    "type": "keyword",
+    "expected_phrase": "in-batch negative sampling and moco",
+    "expected_source_contains": "2112.09118"
+  },
+  {
+    "question": "How close does RAG get to the state of the art on FEVER?",
+    "type": "keyword",
+    "expected_phrase": "within 4.3%",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "How many parameters do the Self-RAG models have?",
+    "type": "keyword",
+    "expected_phrase": "7b and 13b parameters",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "What does RAG assume about the retrieved document so the system can be trained end to end?",
+    "type": "semantic",
+    "expected_phrase": "latent variable",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "How is the model made to look things up only when that is useful?",
+    "type": "semantic",
+    "expected_phrase": "on demand",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "Why are classic keyword retrieval methods limited?",
+    "type": "semantic",
+    "expected_phrase": "near-exact match",
+    "expected_source_contains": "2112.09118"
+  },
+  {
+    "question": "What is the drawback of representing a query and a passage with one vector each?",
+    "type": "semantic",
+    "expected_phrase": "fine-grained interactions between terms",
+    "expected_source_contains": "2112.09118"
+  },
+  {
+    "question": "Which kind of corruption gave BART its best results?",
+    "type": "semantic",
+    "expected_phrase": "randomly shuffling the order of the original sentences",
+    "expected_source_contains": "1910.13461"
+  },
+  {
+    "question": "How does BART relate to earlier pre-trained language models?",
+    "type": "semantic",
+    "expected_phrase": "generalizing bert",
+    "expected_source_contains": "1910.13461"
+  },
+  {
+    "question": "What goes wrong when a system fetches passages whether or not they help?",
+    "type": "semantic",
+    "expected_phrase": "retrieve passages indiscriminately",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "How does the model check its own answer against the evidence?",
+    "type": "semantic",
+    "expected_phrase": "critique tokens to criticize its own output",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "What works better than the inverse cloze task for building positive pairs?",
+    "type": "semantic",
+    "expected_phrase": "cropping works better than the inverse cloze task",
+    "expected_source_contains": "2112.09118"
+  },
+  {
+    "question": "What is the difference between the two ways RAG combines documents?",
+    "type": "semantic",
+    "expected_phrase": "can predict each target token based on a different document",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "How does RAG-Sequence decode when the likelihood does not factor per token?",
+    "type": "mixed",
+    "expected_phrase": "run beam search for each document",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "What is the training objective for question and passage vectors in DPR?",
+    "type": "mixed",
+    "expected_phrase": "all pairs of questions and passages in a batch",
+    "expected_source_contains": "2004.04906"
+  },
+  {
+    "question": "Did the DPR paper try combining BM25 with its dense scores?",
+    "type": "mixed",
+    "expected_phrase": "linear combination of their scores",
+    "expected_source_contains": "2004.04906"
+  },
+  {
+    "question": "Which tasks does Self-RAG beat ChatGPT on?",
+    "type": "mixed",
+    "expected_phrase": "open-domain qa, reasoning and fact verification",
+    "expected_source_contains": "2310.11511"
+  },
+  {
+    "question": "What advantage do RAG's generated answers show over a BART baseline?",
+    "type": "mixed",
+    "expected_phrase": "more factual, specific, and diverse",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "What kind of memory does RAG use besides the generator's weights?",
+    "type": "mixed",
+    "expected_phrase": "dense vector index of wikipedia",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "What kind of model is the generator memory in RAG?",
+    "type": "mixed",
+    "expected_phrase": "pre-trained seq2seq transformer",
+    "expected_source_contains": "2005.11401"
+  },
+  {
+    "question": "What decides when Self-RAG retrieves?",
+    "type": "mixed",
+    "expected_phrase": "decides when to retrieve",
+    "expected_source_contains": "2310.11511"
   }
 ]
