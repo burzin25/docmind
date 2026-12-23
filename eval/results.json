@@ -1,0 +1,1687 @@
+{
+  "k": 5,
+  "n_questions": 30,
+  "n_chunks": 496,
+  "retrieval": {
+    "dense": {
+      "setup": "dense",
+      "k": 5,
+      "total": 30,
+      "hits": 7,
+      "hit_rate": 0.23333333333333334,
+      "mrr": 0.11388888888888889,
+      "by_type": {
+        "keyword": {
+          "total": 12,
+          "hits": 5,
+          "hit_rate": 0.4166666666666667,
+          "mrr": 0.21527777777777776
+        },
+        "semantic": {
+          "total": 10,
+          "hits": 0,
+          "hit_rate": 0.0,
+          "mrr": 0.0
+        },
+        "mixed": {
+          "total": 8,
+          "hits": 2,
+          "hit_rate": 0.25,
+          "mrr": 0.10416666666666666
+        }
+      },
+      "per_question": [
+        {
+          "question": "How many trainable parameters does the full RAG model have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.19",
+            "2310.11511.pdf p.9"
+          ]
+        },
+        {
+          "question": "What values can the ISSUP critique token take in Self-RAG?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.2"
+          ]
+        },
+        {
+          "question": "By how much does DPR beat Lucene-BM25 in top-20 passage retrieval accuracy?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.8",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5"
+          ]
+        },
+        {
+          "question": "What top-5 accuracy does DPR reach compared with BM25?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.6"
+          ]
+        },
+        {
+          "question": "What pre-training objective did ORQA propose?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.3",
+            "2310.11511.pdf p.15",
+            "2310.11511.pdf p.10"
+          ]
+        },
+        {
+          "question": "How many parameters does BART-large have?",
+          "type": "keyword",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.8",
+            "2005.11401.pdf p.3",
+            "1910.13461.pdf p.5",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "By how many ROUGE points does BART improve over previous work on XSum?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.8",
+            "2004.04906.pdf p.7",
+            "2112.09118.pdf p.20",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "Which model initialises the document encoder of the RAG retriever?",
+          "type": "keyword",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "Which algorithm finds the top-K documents for a query in RAG?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "Which two negative sampling techniques does Contriever use?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.3",
+            "2112.09118.pdf p.5",
+            "2004.04906.pdf p.6",
+            "2112.09118.pdf p.12",
+            "2112.09118.pdf p.6"
+          ]
+        },
+        {
+          "question": "How close does RAG get to the state of the art on FEVER?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.8",
+            "2005.11401.pdf p.10",
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.7"
+          ]
+        },
+        {
+          "question": "How many parameters do the Self-RAG models have?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.10",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What does RAG assume about the retrieved document so the system can be trained end to end?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.8",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "How is the model made to look things up only when that is useful?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.6",
+            "2004.04906.pdf p.1",
+            "2310.11511.pdf p.17",
+            "2310.11511.pdf p.9"
+          ]
+        },
+        {
+          "question": "Why are classic keyword retrieval methods limited?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2112.09118.pdf p.3",
+            "2004.04906.pdf p.7",
+            "2112.09118.pdf p.2",
+            "2310.11511.pdf p.20",
+            "2112.09118.pdf p.14"
+          ]
+        },
+        {
+          "question": "What is the drawback of representing a query and a passage with one vector each?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2112.09118.pdf p.4",
+            "2112.09118.pdf p.3",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.6",
+            "2004.04906.pdf p.7"
+          ]
+        },
+        {
+          "question": "Which kind of corruption gave BART its best results?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.8",
+            "2005.11401.pdf p.7",
+            "1910.13461.pdf p.2"
+          ]
+        },
+        {
+          "question": "How does BART relate to earlier pre-trained language models?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.4",
+            "1910.13461.pdf p.6"
+          ]
+        },
+        {
+          "question": "What goes wrong when a system fetches passages whether or not they help?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.27",
+            "2310.11511.pdf p.18",
+            "2310.11511.pdf p.20",
+            "2004.04906.pdf p.2",
+            "2310.11511.pdf p.1"
+          ]
+        },
+        {
+          "question": "How does the model check its own answer against the evidence?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.17",
+            "2310.11511.pdf p.20",
+            "1910.13461.pdf p.7",
+            "2310.11511.pdf p.27",
+            "2310.11511.pdf p.10"
+          ]
+        },
+        {
+          "question": "What works better than the inverse cloze task for building positive pairs?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2112.09118.pdf p.12",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.4",
+            "2112.09118.pdf p.5",
+            "2004.04906.pdf p.3"
+          ]
+        },
+        {
+          "question": "What is the difference between the two ways RAG combines documents?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.8",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.10",
+            "2005.11401.pdf p.7"
+          ]
+        },
+        {
+          "question": "How does RAG-Sequence decode when the likelihood does not factor per token?",
+          "type": "mixed",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3"
+          ]
+        },
+        {
+          "question": "What is the training objective for question and passage vectors in DPR?",
+          "type": "mixed",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.8",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.7",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.3"
+          ]
+        },
+        {
+          "question": "Did the DPR paper try combining BM25 with its dense scores?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.1",
+            "2310.11511.pdf p.19"
+          ]
+        },
+        {
+          "question": "Which tasks does Self-RAG beat ChatGPT on?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.1",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.10"
+          ]
+        },
+        {
+          "question": "What advantage do RAG's generated answers show over a BART baseline?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.6",
+            "2310.11511.pdf p.20",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What kind of memory does RAG use besides the generator's weights?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.8",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.9",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What kind of model is the generator memory in RAG?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.9",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.8"
+          ]
+        },
+        {
+          "question": "What decides when Self-RAG retrieves?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.20",
+            "2310.11511.pdf p.4"
+          ]
+        }
+      ]
+    },
+    "sparse": {
+      "setup": "sparse",
+      "k": 5,
+      "total": 30,
+      "hits": 21,
+      "hit_rate": 0.7,
+      "mrr": 0.45222222222222225,
+      "by_type": {
+        "keyword": {
+          "total": 12,
+          "hits": 12,
+          "hit_rate": 1.0,
+          "mrr": 0.5444444444444445
+        },
+        "semantic": {
+          "total": 10,
+          "hits": 3,
+          "hit_rate": 0.3,
+          "mrr": 0.16999999999999998
+        },
+        "mixed": {
+          "total": 8,
+          "hits": 6,
+          "hit_rate": 0.75,
+          "mrr": 0.6666666666666667
+        }
+      },
+      "per_question": [
+        {
+          "question": "How many trainable parameters does the full RAG model have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.19",
+            "1910.13461.pdf p.3",
+            "1910.13461.pdf p.3"
+          ]
+        },
+        {
+          "question": "What values can the ISSUP critique token take in Self-RAG?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.5"
+          ]
+        },
+        {
+          "question": "By how much does DPR beat Lucene-BM25 in top-20 passage retrieval accuracy?",
+          "type": "keyword",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.6",
+            "2004.04906.pdf p.7",
+            "2004.04906.pdf p.1",
+            "2004.04906.pdf p.12"
+          ]
+        },
+        {
+          "question": "What top-5 accuracy does DPR reach compared with BM25?",
+          "type": "keyword",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5"
+          ]
+        },
+        {
+          "question": "What pre-training objective did ORQA propose?",
+          "type": "keyword",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.5",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.1",
+            "2112.09118.pdf p.9"
+          ]
+        },
+        {
+          "question": "How many parameters does BART-large have?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.3",
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.3",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "By how many ROUGE points does BART improve over previous work on XSum?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.1",
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.8",
+            "1910.13461.pdf p.6"
+          ]
+        },
+        {
+          "question": "Which model initialises the document encoder of the RAG retriever?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.4"
+          ]
+        },
+        {
+          "question": "Which algorithm finds the top-K documents for a query in RAG?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.4"
+          ]
+        },
+        {
+          "question": "Which two negative sampling techniques does Contriever use?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.7",
+            "2004.04906.pdf p.6",
+            "2112.09118.pdf p.6",
+            "2112.09118.pdf p.5"
+          ]
+        },
+        {
+          "question": "How close does RAG get to the state of the art on FEVER?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.2",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.9",
+            "2310.11511.pdf p.2"
+          ]
+        },
+        {
+          "question": "How many parameters do the Self-RAG models have?",
+          "type": "keyword",
+          "rank": 5,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.3",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.10",
+            "2005.11401.pdf p.18",
+            "2310.11511.pdf p.1"
+          ]
+        },
+        {
+          "question": "What does RAG assume about the retrieved document so the system can be trained end to end?",
+          "type": "semantic",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "2005.11401.pdf p.3",
+            "2004.04906.pdf p.7",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2"
+          ]
+        },
+        {
+          "question": "How is the model made to look things up only when that is useful?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.5",
+            "2005.11401.pdf p.9",
+            "2004.04906.pdf p.8",
+            "2310.11511.pdf p.27",
+            "2310.11511.pdf p.25"
+          ]
+        },
+        {
+          "question": "Why are classic keyword retrieval methods limited?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.20",
+            "2310.11511.pdf p.20",
+            "2310.11511.pdf p.8"
+          ]
+        },
+        {
+          "question": "What is the drawback of representing a query and a passage with one vector each?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.3",
+            "2004.04906.pdf p.3",
+            "2310.11511.pdf p.19",
+            "2310.11511.pdf p.18",
+            "2310.11511.pdf p.29"
+          ]
+        },
+        {
+          "question": "Which kind of corruption gave BART its best results?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.6"
+          ]
+        },
+        {
+          "question": "How does BART relate to earlier pre-trained language models?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.9",
+            "1910.13461.pdf p.8",
+            "1910.13461.pdf p.3",
+            "1910.13461.pdf p.5",
+            "2005.11401.pdf p.3"
+          ]
+        },
+        {
+          "question": "What goes wrong when a system fetches passages whether or not they help?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.5",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.1",
+            "2310.11511.pdf p.26",
+            "2004.04906.pdf p.6"
+          ]
+        },
+        {
+          "question": "How does the model check its own answer against the evidence?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.20",
+            "2005.11401.pdf p.7",
+            "2310.11511.pdf p.29",
+            "2310.11511.pdf p.17",
+            "2310.11511.pdf p.9"
+          ]
+        },
+        {
+          "question": "What works better than the inverse cloze task for building positive pairs?",
+          "type": "semantic",
+          "rank": 5,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.3",
+            "2112.09118.pdf p.12",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.2"
+          ]
+        },
+        {
+          "question": "What is the difference between the two ways RAG combines documents?",
+          "type": "semantic",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.5",
+            "2004.04906.pdf p.6",
+            "2310.11511.pdf p.26",
+            "2005.11401.pdf p.7"
+          ]
+        },
+        {
+          "question": "How does RAG-Sequence decode when the likelihood does not factor per token?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "1910.13461.pdf p.3"
+          ]
+        },
+        {
+          "question": "What is the training objective for question and passage vectors in DPR?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.3",
+            "2004.04906.pdf p.9",
+            "2004.04906.pdf p.13",
+            "2004.04906.pdf p.2"
+          ]
+        },
+        {
+          "question": "Did the DPR paper try combining BM25 with its dense scores?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2112.09118.pdf p.7",
+            "2004.04906.pdf p.5",
+            "2112.09118.pdf p.10"
+          ]
+        },
+        {
+          "question": "Which tasks does Self-RAG beat ChatGPT on?",
+          "type": "mixed",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.1",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.20"
+          ]
+        },
+        {
+          "question": "What advantage do RAG's generated answers show over a BART baseline?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.7",
+            "2005.11401.pdf p.7",
+            "1910.13461.pdf p.7",
+            "2005.11401.pdf p.17"
+          ]
+        },
+        {
+          "question": "What kind of memory does RAG use besides the generator's weights?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.13",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.2"
+          ]
+        },
+        {
+          "question": "What kind of model is the generator memory in RAG?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2004.04906.pdf p.13",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What decides when Self-RAG retrieves?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.1",
+            "2310.11511.pdf p.9"
+          ]
+        }
+      ]
+    },
+    "fusion": {
+      "setup": "fusion",
+      "k": 5,
+      "total": 30,
+      "hits": 14,
+      "hit_rate": 0.4666666666666667,
+      "mrr": 0.2872222222222222,
+      "by_type": {
+        "keyword": {
+          "total": 12,
+          "hits": 7,
+          "hit_rate": 0.5833333333333334,
+          "mrr": 0.42361111111111116
+        },
+        "semantic": {
+          "total": 10,
+          "hits": 2,
+          "hit_rate": 0.2,
+          "mrr": 0.13333333333333333
+        },
+        "mixed": {
+          "total": 8,
+          "hits": 5,
+          "hit_rate": 0.625,
+          "mrr": 0.275
+        }
+      },
+      "per_question": [
+        {
+          "question": "How many trainable parameters does the full RAG model have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.19",
+            "2310.11511.pdf p.10",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "What values can the ISSUP critique token take in Self-RAG?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.5"
+          ]
+        },
+        {
+          "question": "By how much does DPR beat Lucene-BM25 in top-20 passage retrieval accuracy?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.6",
+            "2004.04906.pdf p.5"
+          ]
+        },
+        {
+          "question": "What top-5 accuracy does DPR reach compared with BM25?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12"
+          ]
+        },
+        {
+          "question": "What pre-training objective did ORQA propose?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.5",
+            "2005.11401.pdf p.3",
+            "1910.13461.pdf p.5"
+          ]
+        },
+        {
+          "question": "How many parameters does BART-large have?",
+          "type": "keyword",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.2",
+            "2005.11401.pdf p.3",
+            "1910.13461.pdf p.7"
+          ]
+        },
+        {
+          "question": "By how many ROUGE points does BART improve over previous work on XSum?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.6"
+          ]
+        },
+        {
+          "question": "Which model initialises the document encoder of the RAG retriever?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3"
+          ]
+        },
+        {
+          "question": "Which algorithm finds the top-K documents for a query in RAG?",
+          "type": "keyword",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.8"
+          ]
+        },
+        {
+          "question": "Which two negative sampling techniques does Contriever use?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.5",
+            "2004.04906.pdf p.6",
+            "2112.09118.pdf p.17",
+            "2004.04906.pdf p.6",
+            "2112.09118.pdf p.11"
+          ]
+        },
+        {
+          "question": "How close does RAG get to the state of the art on FEVER?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.8"
+          ]
+        },
+        {
+          "question": "How many parameters do the Self-RAG models have?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.9",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2310.11511.pdf p.10",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What does RAG assume about the retrieved document so the system can be trained end to end?",
+          "type": "semantic",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.19",
+            "2004.04906.pdf p.2",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "How is the model made to look things up only when that is useful?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.17",
+            "2005.11401.pdf p.19",
+            "1910.13461.pdf p.5",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "Why are classic keyword retrieval methods limited?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.20",
+            "2004.04906.pdf p.7",
+            "2112.09118.pdf p.2",
+            "2112.09118.pdf p.3",
+            "2005.11401.pdf p.18"
+          ]
+        },
+        {
+          "question": "What is the drawback of representing a query and a passage with one vector each?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.3",
+            "2112.09118.pdf p.4",
+            "2004.04906.pdf p.3",
+            "2112.09118.pdf p.3",
+            "2004.04906.pdf p.3"
+          ]
+        },
+        {
+          "question": "Which kind of corruption gave BART its best results?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.2",
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.8",
+            "1910.13461.pdf p.6"
+          ]
+        },
+        {
+          "question": "How does BART relate to earlier pre-trained language models?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.3",
+            "1910.13461.pdf p.4",
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.8",
+            "1910.13461.pdf p.5"
+          ]
+        },
+        {
+          "question": "What goes wrong when a system fetches passages whether or not they help?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.18",
+            "2310.11511.pdf p.7",
+            "2004.04906.pdf p.7",
+            "2310.11511.pdf p.27",
+            "2310.11511.pdf p.5"
+          ]
+        },
+        {
+          "question": "How does the model check its own answer against the evidence?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.17",
+            "2310.11511.pdf p.29",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.29",
+            "2310.11511.pdf p.20"
+          ]
+        },
+        {
+          "question": "What works better than the inverse cloze task for building positive pairs?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2112.09118.pdf p.12",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.4",
+            "2112.09118.pdf p.3"
+          ]
+        },
+        {
+          "question": "What is the difference between the two ways RAG combines documents?",
+          "type": "semantic",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.8",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "How does RAG-Sequence decode when the likelihood does not factor per token?",
+          "type": "mixed",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3"
+          ]
+        },
+        {
+          "question": "What is the training objective for question and passage vectors in DPR?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.3",
+            "2004.04906.pdf p.7",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.9"
+          ]
+        },
+        {
+          "question": "Did the DPR paper try combining BM25 with its dense scores?",
+          "type": "mixed",
+          "rank": 5,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5"
+          ]
+        },
+        {
+          "question": "Which tasks does Self-RAG beat ChatGPT on?",
+          "type": "mixed",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.1",
+            "2310.11511.pdf p.9"
+          ]
+        },
+        {
+          "question": "What advantage do RAG's generated answers show over a BART baseline?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.5"
+          ]
+        },
+        {
+          "question": "What kind of memory does RAG use besides the generator's weights?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.17",
+            "2310.11511.pdf p.9",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "What kind of model is the generator memory in RAG?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.17",
+            "2310.11511.pdf p.5"
+          ]
+        },
+        {
+          "question": "What decides when Self-RAG retrieves?",
+          "type": "mixed",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.20",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.9",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.10"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "setup": "hybrid",
+      "k": 5,
+      "total": 30,
+      "hits": 21,
+      "hit_rate": 0.7,
+      "mrr": 0.4677777777777778,
+      "by_type": {
+        "keyword": {
+          "total": 12,
+          "hits": 10,
+          "hit_rate": 0.8333333333333334,
+          "mrr": 0.6041666666666666
+        },
+        "semantic": {
+          "total": 10,
+          "hits": 4,
+          "hit_rate": 0.4,
+          "mrr": 0.12833333333333333
+        },
+        "mixed": {
+          "total": 8,
+          "hits": 7,
+          "hit_rate": 0.875,
+          "mrr": 0.6875
+        }
+      },
+      "per_question": [
+        {
+          "question": "How many trainable parameters does the full RAG model have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.19",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.2"
+          ]
+        },
+        {
+          "question": "What values can the ISSUP critique token take in Self-RAG?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.19",
+            "2310.11511.pdf p.3"
+          ]
+        },
+        {
+          "question": "By how much does DPR beat Lucene-BM25 in top-20 passage retrieval accuracy?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.1",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.12"
+          ]
+        },
+        {
+          "question": "What top-5 accuracy does DPR reach compared with BM25?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.6",
+            "2004.04906.pdf p.5"
+          ]
+        },
+        {
+          "question": "What pre-training objective did ORQA propose?",
+          "type": "keyword",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.5",
+            "2004.04906.pdf p.1",
+            "1910.13461.pdf p.3"
+          ]
+        },
+        {
+          "question": "How many parameters does BART-large have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.18",
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.5",
+            "1910.13461.pdf p.3"
+          ]
+        },
+        {
+          "question": "By how many ROUGE points does BART improve over previous work on XSum?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.1",
+            "1910.13461.pdf p.1",
+            "2005.11401.pdf p.6",
+            "1910.13461.pdf p.8"
+          ]
+        },
+        {
+          "question": "Which model initialises the document encoder of the RAG retriever?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.3",
+            "2112.09118.pdf p.3"
+          ]
+        },
+        {
+          "question": "Which algorithm finds the top-K documents for a query in RAG?",
+          "type": "keyword",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.7"
+          ]
+        },
+        {
+          "question": "Which two negative sampling techniques does Contriever use?",
+          "type": "keyword",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.6",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.6",
+            "2112.09118.pdf p.8",
+            "2112.09118.pdf p.7"
+          ]
+        },
+        {
+          "question": "How close does RAG get to the state of the art on FEVER?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.6"
+          ]
+        },
+        {
+          "question": "How many parameters do the Self-RAG models have?",
+          "type": "keyword",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.1",
+            "2005.11401.pdf p.18",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.1",
+            "2005.11401.pdf p.19"
+          ]
+        },
+        {
+          "question": "What does RAG assume about the retrieved document so the system can be trained end to end?",
+          "type": "semantic",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.3",
+            "2310.11511.pdf p.1",
+            "2005.11401.pdf p.18",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "How is the model made to look things up only when that is useful?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.17",
+            "2004.04906.pdf p.8",
+            "1910.13461.pdf p.5",
+            "2004.04906.pdf p.8",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "Why are classic keyword retrieval methods limited?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.7",
+            "2004.04906.pdf p.12",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.20"
+          ]
+        },
+        {
+          "question": "What is the drawback of representing a query and a passage with one vector each?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2004.04906.pdf p.3",
+            "2112.09118.pdf p.3",
+            "2004.04906.pdf p.3",
+            "2004.04906.pdf p.3",
+            "2310.11511.pdf p.19"
+          ]
+        },
+        {
+          "question": "Which kind of corruption gave BART its best results?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "1910.13461.pdf p.2",
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.6",
+            "1910.13461.pdf p.1",
+            "1910.13461.pdf p.7"
+          ]
+        },
+        {
+          "question": "How does BART relate to earlier pre-trained language models?",
+          "type": "semantic",
+          "rank": 5,
+          "hit": true,
+          "retrieved": [
+            "1910.13461.pdf p.3",
+            "1910.13461.pdf p.7",
+            "1910.13461.pdf p.2",
+            "2005.11401.pdf p.9",
+            "1910.13461.pdf p.1"
+          ]
+        },
+        {
+          "question": "What goes wrong when a system fetches passages whether or not they help?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.18",
+            "2310.11511.pdf p.20",
+            "2004.04906.pdf p.7",
+            "2310.11511.pdf p.5",
+            "2310.11511.pdf p.17"
+          ]
+        },
+        {
+          "question": "How does the model check its own answer against the evidence?",
+          "type": "semantic",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.17",
+            "2005.11401.pdf p.7",
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.20"
+          ]
+        },
+        {
+          "question": "What works better than the inverse cloze task for building positive pairs?",
+          "type": "semantic",
+          "rank": 3,
+          "hit": true,
+          "retrieved": [
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.4",
+            "2112.09118.pdf p.2",
+            "2112.09118.pdf p.5",
+            "2112.09118.pdf p.12"
+          ]
+        },
+        {
+          "question": "What is the difference between the two ways RAG combines documents?",
+          "type": "semantic",
+          "rank": 4,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.7",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.9"
+          ]
+        },
+        {
+          "question": "How does RAG-Sequence decode when the likelihood does not factor per token?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.4",
+            "2005.11401.pdf p.3",
+            "2005.11401.pdf p.3",
+            "2310.11511.pdf p.4"
+          ]
+        },
+        {
+          "question": "What is the training objective for question and passage vectors in DPR?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.2",
+            "2004.04906.pdf p.9",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.12",
+            "2004.04906.pdf p.2"
+          ]
+        },
+        {
+          "question": "Did the DPR paper try combining BM25 with its dense scores?",
+          "type": "mixed",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2004.04906.pdf p.5",
+            "2004.04906.pdf p.5",
+            "2112.09118.pdf p.7",
+            "2004.04906.pdf p.8",
+            "2004.04906.pdf p.1"
+          ]
+        },
+        {
+          "question": "Which tasks does Self-RAG beat ChatGPT on?",
+          "type": "mixed",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.1",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.8",
+            "2310.11511.pdf p.10"
+          ]
+        },
+        {
+          "question": "What advantage do RAG's generated answers show over a BART baseline?",
+          "type": "mixed",
+          "rank": null,
+          "hit": false,
+          "retrieved": [
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.5",
+            "2005.11401.pdf p.6",
+            "2005.11401.pdf p.7"
+          ]
+        },
+        {
+          "question": "What kind of memory does RAG use besides the generator's weights?",
+          "type": "mixed",
+          "rank": 2,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.17"
+          ]
+        },
+        {
+          "question": "What kind of model is the generator memory in RAG?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.2",
+            "2005.11401.pdf p.19",
+            "2005.11401.pdf p.1",
+            "2005.11401.pdf p.3"
+          ]
+        },
+        {
+          "question": "What decides when Self-RAG retrieves?",
+          "type": "mixed",
+          "rank": 1,
+          "hit": true,
+          "retrieved": [
+            "2310.11511.pdf p.6",
+            "2310.11511.pdf p.4",
+            "2310.11511.pdf p.2",
+            "2310.11511.pdf p.10",
+            "2310.11511.pdf p.1"
+          ]
+        }
+      ]
+    }
+  }
+}
