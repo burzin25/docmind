@@ -115,19 +115,19 @@ reported overall and by question type:
 python evaluate.py
 ```
 
-**Results are not recorded in this README yet.** An earlier version showed a table of
-80% / 60% / 100%; it was not backed by the test set in the repository (one scorable question at the time),
-so it was removed. Run `python evaluate.py` to produce real numbers (saved to `eval/results.json`).
+Results from the run recorded in `eval/results.json` (30 questions, 5 papers, top 5):
 
-### Export data for the interactive demo
+| Setup | Hit-rate@5 | MRR |
+|---|---|---|
+| `dense` (embeddings only) | 23% (7/30) | 0.11 |
+| `sparse` (BM25 only) | 70% (21/30) | 0.45 |
+| `fusion` (RRF, no reranker) | 47% (14/30) | 0.29 |
+| `hybrid` (RRF + cross-encoder) | 70% (21/30) | 0.47 |
 
-```bash
-python scripts/export_demo.py --answers   # --answers needs GROQ_API_KEY; omit it to skip LLM answers
-```
-
-This replays all 30 questions through the real pipeline and writes `demo_export/demo.json`:
-the ranks at every stage (BM25, dense, RRF, cross-encoder), the passages involved, the benchmark
-numbers, and optionally the recorded LLM answers. The portfolio demo page is driven by that file.
+What this run shows: on this corpus and these questions, keyword search is strong (every keyword
+question hit), embeddings alone are weak, merging the two lists without a reranker did worse than BM25
+alone, and the cross-encoder recovered that loss. Six paraphrase-style questions were not found by any
+stage. Try it yourself in the interactive demo: <https://burzin25.github.io/docmind/>.
 
 Limits to keep in mind: 30 questions means one question is about 3 points; the questions were written
 by the author, and the corpus is five papers on related topics, so this is a small benchmark, not a
