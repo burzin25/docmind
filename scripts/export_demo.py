@@ -165,7 +165,7 @@ def main() -> None:
     }
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "demo.json").write_text(json.dumps(demo, indent=1, ensure_ascii=False))
+    (out / "demo.json").write_text(json.dumps(demo, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"\nWrote {out / 'demo.json'}  ({len(questions)} questions, {len(used)} passages)")
     for name, s in benchmark["setups"].items():
         print(f"  {name:<7} hit-rate@{args.k} {s['hits']}/{s['total']}  MRR {s['mrr']:.2f}")

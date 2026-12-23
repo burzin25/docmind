@@ -11,7 +11,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)  # .env wins over stale shell variables
 
 # --- Paths -------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -43,4 +43,4 @@ FINAL_TOP_K = 5  # chunks handed to the LLM / shown to the user
 
 # --- Generation ------------------------------------------------------------
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "groq/compound-mini")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
